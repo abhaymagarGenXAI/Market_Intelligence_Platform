@@ -1,0 +1,8 @@
+# Everything needed to run the dashboard (not the data pipeline).
+streamlit>=1.55
+pandas>=2.0
+numpy
+openpyxl>=3.1
+altair>=5
+python-dotenv>=1.0
+groq>=0.30
